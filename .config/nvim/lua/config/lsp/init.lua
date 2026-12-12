@@ -357,6 +357,7 @@ function M.setup()
     setup_server("html")
     setup_server("tsc")
     setup_server("cssls")
+    setup_server("sourcekit")
 
     -- customized servers
     setup_server("dartls", dartls.setup)
