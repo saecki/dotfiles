@@ -1,5 +1,7 @@
 local M = {}
 
+M.is_mac = jit.os == "OSX"
+
 function M.bash_eval(command)
     local file = io.popen(command, "r")
     local res = file:read("*all")

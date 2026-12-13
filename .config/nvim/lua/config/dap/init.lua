@@ -4,6 +4,7 @@ local dapui = require("dapui")
 local wk = require("which-key.config")
 local shared = require("shared")
 local dap_rust = require("config.dap.rust")
+local util = require("util")
 
 local M = {}
 
@@ -24,7 +25,8 @@ end
 function M.setup()
     dap.adapters.lldb = {
         type = "executable",
-        command = "/usr/bin/lldb-dap",
+        command = util.is_mac and "/Library/Developer/CommandLineTools/usr/bin/lldb-dap"
+            or "/usr/bin/lldb-dap",
         name = "lldb",
     }
 
