@@ -2,6 +2,11 @@
 # Environment variables
 # ===================================================
 
+# Prioritize homebrew path
+if [[ "$OSTYPE" == darwin* ]]; then
+    export PATH="/opt/homebrew/bin:$PATH"
+fi
+
 # Zsh
 export HISTFILE=$HOME/.cache/zsh/.zsh_history
 export HISTSIZE=10000
