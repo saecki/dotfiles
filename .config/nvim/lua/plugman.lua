@@ -643,7 +643,7 @@ local function ensure_installed_git_repo(spec)
         if success and spec.checkout then
             success = async_command(
                 reg_idx,
-                { "git", "checkout", "--quiet", spec.checkout },
+                { "git", "checkout", "--quiet", "--recurse-submodules", spec.checkout },
                 { cwd = package_path, verbosity = 1 }
             )
         end
