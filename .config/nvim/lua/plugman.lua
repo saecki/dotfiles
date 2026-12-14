@@ -752,7 +752,7 @@ function M.dev_repo(cfg_file, spec)
         if success and spec.checkout then
             success = async_command(
                 reg_idx,
-                { "git", "checkout", "--quiet", spec.checkout },
+                { "git", "checkout", "--quiet", "--recurse-submodules", spec.checkout },
                 { cwd = project_path, verbosity = 1 }
             )
         end
@@ -856,7 +856,7 @@ local function restore_plugin(name, locked_commit)
 
     local success = async_command(
         reg_idx,
-        { "git", "checkout", "--quiet", locked_commit },
+        { "git", "checkout", "--quiet", "--recurse-submodules", locked_commit  },
         { cwd = package_path }
     )
     if success then
@@ -1008,7 +1008,7 @@ local function update_plugin(reg_idx, plug)
     -- checkout newest commit
     local success = async_command(
         reg_idx,
-        { "git", "checkout", "--quiet", newest_commit },
+        { "git", "checkout", "--quiet", "--recurse-submodules", newest_commit },
         { cwd = package_path }
     )
     if not success then
