@@ -58,7 +58,7 @@ function M.setup()
     -- completion
     pm.add("blink", {
         source = "Saghen/blink.cmp",
-        checkout = "v1.10.0",
+        checkout = "v1.10.2",
     })
 
     -- git
