@@ -3,7 +3,6 @@
 ["echasnovski/mini.hipatterns","012ae1f3070ad47973d09c730091be2ee4bef09c"]
 ["lukas-reineke/indent-blankline.nvim","241f445e6b6e71880a5c535d450e36d9e85c9f61"]
 ["nvim-tree/nvim-web-devicons","f7a6f1276208888ccea56ffb0f28cf4262b6b3ba"]
-["mg979/vim-visual-multi","a6975e7c1ee157615bbc80fc25e4392f71c344d4"]
 ["kyazdani42/nvim-tree.lua","61f0f36f1bca2447b5c96b7e147c20ad5aa53a70"]
 ["stevearc/oil.nvim","4111fbea7a68b1f64527f3e531f78be895b286ee"]
 ["MagicDuck/grug-far.nvim","91b7e58b6ffc6ddad5acb7a7c1df21257724449e"]

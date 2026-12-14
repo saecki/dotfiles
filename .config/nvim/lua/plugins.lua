@@ -16,10 +16,6 @@ function M.setup()
     pm.add("indent-blankline", "lukas-reineke/indent-blankline.nvim")
     pm.add("devicons", "nvim-tree/nvim-web-devicons")
 
-    -- multicursor
-    vim.g.VM_default_mappings = 0
-    pm.add(nil, "mg979/vim-visual-multi")
-
     -- filetree
     pm.add(nil, {
         source = "kyazdani42/nvim-tree.lua",
