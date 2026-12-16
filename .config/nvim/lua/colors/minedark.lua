@@ -5,6 +5,7 @@ local M = {}
 M.palette = {
     bg         = "#181818",
     fg         = "#ffedcd",
+    cursor     = "#add8e6",
 
     dred       = "#cc241d",
     dgreen     = "#98971a",

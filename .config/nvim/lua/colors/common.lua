@@ -5,6 +5,8 @@ function M.highlights(p)
     return {
         -- editor
         Normal          = { fg = p.fg,       bg = p.bg,                          },
+        Cursor          = { fg = p.invtext,  bg = p.cursor                       },
+        MCursor         = { fg = p.invtext,  bg = p.cursor                       },
         SignColumn      = {                  bg = "none",                        },
         LineNr          = { fg = p.text3,                                        },
         CursorLineNr    = { fg = p.text2,                       bold = true      },
